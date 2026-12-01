@@ -1,0 +1,161 @@
+object frmMain: TfrmMain
+  Left = 354
+  Height = 182
+  Top = 142
+  Width = 456
+  Caption = 'Slide'
+  ClientHeight = 182
+  ClientWidth = 456
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  object Label1: TLabel
+    Left = 16
+    Height = 15
+    Top = 8
+    Width = 131
+    Caption = 'Right-Click for the menu'
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clWhite
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    ParentFont = False
+  end
+  object Label2: TLabel
+    Left = 17
+    Height = 15
+    Top = 10
+    Width = 131
+    Caption = 'Right-Click for the menu'
+  end
+  object PopupMenu1: TPopupMenu
+    Left = 152
+    Top = 80
+    object mniAbout: TMenuItem
+      Caption = 'GlassWindowEngine v0.1 - Fabio Lucci'
+      Enabled = False
+    end
+    object N1: TMenuItem
+      Caption = '-'
+    end
+    object cmSelectColor: TMenuItem
+      Caption = '&Select Tint Color...'
+      OnClick = cmSelectColorClick
+    end
+    object cmTint: TMenuItem
+      Caption = '&Tint'
+      Checked = True
+      OnClick = cmTintClick
+    end
+    object cm3DBorder: TMenuItem
+      Caption = '3D Border'
+      Checked = True
+      OnClick = cm3DBorderClick
+    end
+    object N3: TMenuItem
+      Caption = '-'
+    end
+    object cmNormal: TMenuItem
+      Caption = '&No Filter'
+      Checked = True
+      GroupIndex = 1
+      RadioItem = True
+      OnClick = cmNormalClick
+    end
+    object cmMonochrome: TMenuItem
+      Tag = 1
+      Caption = '&Monochrome'
+      GroupIndex = 1
+      RadioItem = True
+      OnClick = cmNormalClick
+    end
+    object cmEmboss: TMenuItem
+      Tag = 2
+      Caption = '&Emboss'
+      GroupIndex = 1
+      RadioItem = True
+      OnClick = cmNormalClick
+    end
+    object cmBlur: TMenuItem
+      Tag = 3
+      Caption = '&Blur'
+      GroupIndex = 1
+      RadioItem = True
+      OnClick = cmNormalClick
+    end
+    object cmDisplace: TMenuItem
+      Tag = 4
+      Caption = '&Displace'
+      GroupIndex = 1
+      RadioItem = True
+      OnClick = cmNormalClick
+    end
+    object N2: TMenuItem
+      Caption = '-'
+      GroupIndex = 1
+    end
+    object cmIncreaseWidth: TMenuItem
+      Caption = '&Increase Width'
+      GroupIndex = 1
+      OnClick = cmIncreaseWidthClick
+    end
+    object cmDecreaseWidth: TMenuItem
+      Caption = '&Decrease Width'
+      GroupIndex = 1
+      OnClick = cmDecreaseWidthClick
+    end
+    object cmIncHeight: TMenuItem
+      Caption = '&Increase Height'
+      GroupIndex = 1
+      OnClick = cmIncHeightClick
+    end
+    object cmDecHeight: TMenuItem
+      Caption = '&Decrease Height'
+      GroupIndex = 1
+      OnClick = cmDecHeightClick
+    end
+    object N4: TMenuItem
+      Caption = '-'
+      GroupIndex = 1
+    end
+    object cmAbout: TMenuItem
+      Caption = '&About'
+      GroupIndex = 1
+      OnClick = cmAboutClick
+    end
+    object Separator1: TMenuItem
+      Caption = '-'
+    end
+    object mniExit: TMenuItem
+      Caption = 'Exit'
+      OnClick = mniExitClick
+    end
+  end
+  object dlgColor: TColorDialog
+    Color = 12615680
+    CustomColors.Strings = (
+      'ColorA=000000'
+      'ColorB=000080'
+      'ColorC=008000'
+      'ColorD=008080'
+      'ColorE=800000'
+      'ColorF=800080'
+      'ColorG=808000'
+      'ColorH=808080'
+      'ColorI=C0C0C0'
+      'ColorJ=0000FF'
+      'ColorK=00FF00'
+      'ColorL=00FFFF'
+      'ColorM=FF0000'
+      'ColorN=FF00FF'
+      'ColorO=FFFF00'
+      'ColorP=FFFFFF'
+      'ColorQ=C0DCC0'
+      'ColorR=F0CAA6'
+      'ColorS=F0FBFF'
+      'ColorT=A4A0A0'
+    )
+    Left = 184
+    Top = 80
+  end
+end
